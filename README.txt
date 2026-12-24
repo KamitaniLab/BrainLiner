@@ -1,4 +1,6 @@
-This is companion software for our database site BrainLiner, which specializes in neurophysiological data: http://www.brainliner.jp
+Note: BrainLiner was shut down on April 30, 2026, and this repository is no longer maintained. The brainliner.jp domain is no longer managed by us.
+
+This is companion software for our database site BrainLiner, which specializes in neurophysiological data.
 
 This is an open source program made by ATR (www.atr.jp) in Kyoto, Japan. Eventually, the purpose of this software will be to time-align neurophysiological and stimuli data.
 
